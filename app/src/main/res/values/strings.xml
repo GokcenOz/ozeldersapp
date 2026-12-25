@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DersOnay</string>
+    <string name="app_subtitle">Onaylı Özel Ders Pazaryeri</string>
+    <string name="badge_verified_tutors">Doğrulanmış Eğitmenler</string>
+    <string name="nav_landing">Ana Sayfa</string>
+    <string name="nav_student">Öğrenci</string>
+    <string name="nav_tutor">Öğretmen</string>
+    <string name="nav_admin">Admin</string>
+    <string name="action_reset_demo">Demo Sıfırla</string>
+    <string name="cd_app_logo">DersOnay logosu</string>
+    <string name="cd_hero_banner">Özel ders pazaryeri illüstrasyonu</string>
+    <string name="cd_reset_demo">Demo verilerini sıfırla</string>
+    <string name="cd_close_dialog">Kapat</string>
+    <string name="cd_verified_badge">Onaylı diploma rozeti</string>
+    <string name="cd_rating_star">Değerlendirme yıldızı</string>
+</resources>

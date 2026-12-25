@@ -1,0 +1,190 @@
+package com.example.data.model
+
+object SeedData {
+    private const val BASE_TIME = 1_766_600_000_000L
+
+    val INITIAL_TUTORS = listOf(
+        TutorEntity(
+            id = "tutor-1",
+            name = "Ayşe Yılmaz",
+            avatarInitials = "AY",
+            avatarColorKey = "indigo",
+            subjectsCsv = listOf("Matematik", "LGS Hazırlık", "YKS (TYT/AYT) Hazırlık").toSubjectsCsv(),
+            university = "ODTÜ (Orta Doğu Teknik Üniversitesi)",
+            department = "İlköğretim Matematik Öğretmenliği",
+            graduationYear = "2019",
+            diplomaFileName = "Ayse_Yilmaz_ODTU_Mezuniyet_Belgesi.pdf",
+            bio = "6 yıllık özel ders ve dershane tecrübesine sahibim. Sınav kaygısı yaşayan öğrencilerle adım adım, temelden ileri seviyeye ilerleyen sabırlı bir metodoloji uyguluyorum.",
+            status = TutorConstants.STATUS_APPROVED,
+            rejectionReason = "",
+            rating = 4.9,
+            reviewCount = 34,
+            appliedAt = "12 Aralık 2026",
+            phone = "0532 418 72 90",
+            email = "ayse.yilmaz@dersonay.example.com",
+            createdAtMillis = BASE_TIME + 4000
+        ),
+        TutorEntity(
+            id = "tutor-2",
+            name = "Caner Kaya",
+            avatarInitials = "CK",
+            avatarColorKey = "emerald",
+            subjectsCsv = listOf("İngilizce", "İlkokul Takviye").toSubjectsCsv(),
+            university = "Boğaziçi Üniversitesi",
+            department = "İngilizce Öğretmenliği",
+            graduationYear = "2020",
+            diplomaFileName = "Caner_Kaya_Bogazici_Diploma.pdf",
+            bio = "Konuşma pratiği, IELTS/TOEFL hazırlık ve ilkokul/ortaokul öğrencileri için oyunlaştırılmış İngilizce dersleri veriyorum.",
+            status = TutorConstants.STATUS_APPROVED,
+            rejectionReason = "",
+            rating = 4.8,
+            reviewCount = 21,
+            appliedAt = "15 Aralık 2026",
+            phone = "0544 309 15 62",
+            email = "caner.kaya@dersonay.example.com",
+            createdAtMillis = BASE_TIME + 3000
+        ),
+        TutorEntity(
+            id = "tutor-3",
+            name = "Mert Demir",
+            avatarInitials = "MD",
+            avatarColorKey = "amber",
+            subjectsCsv = listOf("Fizik", "Matematik", "YKS (TYT/AYT) Hazırlık").toSubjectsCsv(),
+            university = "İTÜ (İstanbul Teknik Üniversitesi)",
+            department = "Fizik Mühendisliği",
+            graduationYear = "2022",
+            diplomaFileName = "EDevlet_Mezun_Belgesi_Mert_Demir.pdf",
+            bio = "YKS Sayısal öğrencilerine günlük hayattan örneklerle kalıcı Fizik ve Matematik öğretiyorum. Deneme analizi ve soru çözüm stratejileri çalışıyoruz.",
+            status = TutorConstants.STATUS_PENDING,
+            rejectionReason = "",
+            rating = 0.0,
+            reviewCount = 0,
+            appliedAt = "24 Aralık 2026",
+            phone = "0535 771 44 18",
+            email = "mert.demir@dersonay.example.com",
+            createdAtMillis = BASE_TIME + 2000
+        ),
+        TutorEntity(
+            id = "tutor-4",
+            name = "Zeynep Arslan",
+            avatarInitials = "ZA",
+            avatarColorKey = "rose",
+            subjectsCsv = listOf("Türkçe & Edebiyat", "LGS Hazırlık", "İlkokul Takviye").toSubjectsCsv(),
+            university = "Hacettepe Üniversitesi",
+            department = "Türkçe Öğretmenliği",
+            graduationYear = "2021",
+            diplomaFileName = "Zeynep_Arslan_Hacettepe_Diploma_2021.jpg",
+            bio = "Yeni nesil paragraf soruları, okuduğunu anlama ve hızlı okuma teknikleri üzerine 4 yıldır aktif özel ders veriyorum.",
+            status = TutorConstants.STATUS_PENDING,
+            rejectionReason = "",
+            rating = 0.0,
+            reviewCount = 0,
+            appliedAt = "25 Aralık 2026",
+            phone = "0505 612 88 04",
+            email = "zeynep.arslan@dersonay.example.com",
+            createdAtMillis = BASE_TIME + 1000
+        )
+    )
+
+    val INITIAL_REQUESTS = listOf(
+        LessonRequestEntity(
+            id = "req-1",
+            studentName = "Selin Aksoy (Veli)",
+            studentPhone = "0533 890 12 34",
+            studentEmail = "selin.aksoy@example.com",
+            subject = "LGS Hazırlık",
+            level = "Ortaokul",
+            format = "Online",
+            city = "",
+            district = "",
+            frequency = "Haftada 2 Saat",
+            budgetMin = 650,
+            budgetMax = 900,
+            description = "8. sınıf kızım için LGS yeni nesil matematik sorularında hız kazanma ve sınav kaygısını azaltma odaklı destek arıyoruz. Temelden sakin bir anlatım tercihimizdir.",
+            createdAt = "24 Aralık 2026",
+            status = TutorConstants.REQUEST_OPEN,
+            acceptedBidId = null,
+            createdAtMillis = BASE_TIME + 4000
+        ),
+        LessonRequestEntity(
+            id = "req-2",
+            studentName = "Emre Çelik",
+            studentPhone = "0542 223 45 67",
+            studentEmail = "emre.celik@example.com",
+            subject = "Fizik",
+            level = "Lise",
+            format = "Yüz Yüze",
+            city = "İstanbul",
+            district = "Kadıköy",
+            frequency = "Haftada 2 Saat",
+            budgetMin = 800,
+            budgetMax = 1100,
+            description = "12. sınıf sayısal öğrencisiyim. AYT Elektrik ve Manyetizma konularında eksiğim var, Kadıköy çevresinde yüz yüze çalışabilecek öğretmen arıyorum.",
+            createdAt = "24 Aralık 2026",
+            status = TutorConstants.REQUEST_OPEN,
+            acceptedBidId = null,
+            createdAtMillis = BASE_TIME + 3000
+        ),
+        LessonRequestEntity(
+            id = "req-3",
+            studentName = "Burak Şahin",
+            studentPhone = "0530 119 88 77",
+            studentEmail = "burak.sahin@example.com",
+            subject = "İngilizce",
+            level = "Yetişkin",
+            format = "Online",
+            city = "",
+            district = "",
+            frequency = "Haftada 3+ Saat",
+            budgetMin = 600,
+            budgetMax = 850,
+            description = "İş görüşmeleri için B1 seviyesinden C1 seviyesine konuşma pratiği yapmak istiyorum. Akşam saatlerinde düzenli online ders yapabiliriz.",
+            createdAt = "23 Aralık 2026",
+            status = TutorConstants.REQUEST_OPEN,
+            acceptedBidId = null,
+            createdAtMillis = BASE_TIME + 2000
+        ),
+        LessonRequestEntity(
+            id = "req-4",
+            studentName = "Derya Özkan (Veli)",
+            studentPhone = "0538 554 31 09",
+            studentEmail = "derya.ozkan@example.com",
+            subject = "İlkokul Takviye",
+            level = "İlkokul",
+            format = "Yüz Yüze",
+            city = "Ankara",
+            district = "Çankaya",
+            frequency = "Haftada 2 Saat",
+            budgetMin = 500,
+            budgetMax = 750,
+            description = "3. sınıf oğlumun ödev alışkanlığı kazanması ve okuma-yazma hızını geliştirmesi için haftada 2 gün yüz yüze destek arıyoruz.",
+            createdAt = "22 Aralık 2026",
+            status = TutorConstants.REQUEST_OPEN,
+            acceptedBidId = null,
+            createdAtMillis = BASE_TIME + 1000
+        )
+    )
+
+    val INITIAL_BIDS = listOf(
+        BidEntity(
+            id = "bid-1",
+            requestId = "req-1",
+            tutorId = "tutor-1",
+            price = 800,
+            message = "Merhaba Selin Hanım, ODTÜ İlköğretim Matematik mezunuyum. LGS yeni nesil sorularda öğrencilerin en çok zorlandığı okuma-anlama ve denklem kurma adımlarını basitleştirerek çalışıyorum. İlk derste seviye tespiti yapabiliriz.",
+            status = TutorConstants.BID_PENDING,
+            createdAt = "24 Aralık 2026",
+            createdAtMillis = BASE_TIME + 2000
+        ),
+        BidEntity(
+            id = "bid-2",
+            requestId = "req-3",
+            tutorId = "tutor-2",
+            price = 750,
+            message = "Merhaba Burak Bey, Boğaziçi İngilizce Öğretmenliği mezunuyum. İş İngilizcesi ve mülakat simülasyonları üzerine düzenli konuşma kulübü formatında dersler işliyorum. Hafta içi 19:00 sonrası uygunum.",
+            status = TutorConstants.BID_PENDING,
+            createdAt = "23 Aralık 2026",
+            createdAtMillis = BASE_TIME + 1000
+        )
+    )
+}
